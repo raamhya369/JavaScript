@@ -2,7 +2,7 @@
 let customerName = "John Doe";
 let customerType = "Premium";
 let purchaseAmount = 7456;
-
+///////////////
 //1. Calculate Discount 
 
 
